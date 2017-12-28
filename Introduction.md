@@ -5,6 +5,7 @@
 $ git clone "url"
 $ cd RailApp
 $ bundle install # Gemfile に記述してある gem をインストールする
+$ npm install or yarn install # npm をインストールする必要あり
 $ rails db:create # テーブルを作成する
 $ rails db:migrate # マイグレーション
 $ rails db:seed # seedを実行
