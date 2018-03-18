@@ -9,4 +9,4 @@
 | エラータイトル | ディストリビューション |
 |:--------------------|:------------------------:|
 |[Failed to build gem native extension.](Failed-to-build-gem-native-extension.)|Ubuntu 16.04 LTS|
-|[mysql2のインストールで"Failed to build gem native extension"](./linux_2.md)|Ubuntu 16.04 LTS|
+|[mysql2のインストールで"Failed to build gem native extension"](mysql2のインストールで"Failed-to-build-gem-native-extension")|Ubuntu 16.04 LTS|
