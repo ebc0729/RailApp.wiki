@@ -1,0 +1,12 @@
+# RailApp環境構築 トラブルシューティング
+
+## Windows
+
+## Mac
+
+## Linux
+
+| エラータイトル | ディストリビューション |
+|:--------------------|:------------------------:|
+|[Failed to build gem native extension.](./linux/1.md)|Ubuntu 16.04 LTS|
+|[mysql2のインストールで"Failed to build gem native extension"](./linux/2.md)|Ubuntu 16.04 LTS|
